@@ -90,8 +90,8 @@ Engineering degree in Computer Engineering, ESPRIT · AWS Certified Developer, A
 ## Tech I work with
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,nodejs,ts,python,kafka,redis,postgres,mongodb,elasticsearch,react,nextjs,tailwind,docker,kubernetes,aws,githubactions,prometheus,grafana,nginx&perline=10&theme=dark">
-  <img alt="Java, Spring, Node.js, TypeScript, Python, Kafka, Redis, PostgreSQL, MongoDB, Elasticsearch, React, Next.js, Tailwind, Docker, Kubernetes, AWS, GitHub Actions, Prometheus, Grafana, Nginx" src="https://skillicons.dev/icons?i=java,spring,nodejs,ts,python,kafka,redis,postgres,mongodb,elasticsearch,react,nextjs,tailwind,docker,kubernetes,aws,githubactions,prometheus,grafana,nginx&perline=10&theme=light">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cnodejs%2Cts%2Cpython%2Ckafka%2Credis%2Cpostgres%2Cmongodb%2Celasticsearch%2Creact%2Cnextjs%2Ctailwind%2Cdocker%2Ckubernetes%2Caws%2Cgithubactions%2Cprometheus%2Cgrafana%2Cnginx&perline=10&theme=dark">
+  <img alt="Java, Spring, Node.js, TypeScript, Python, Kafka, Redis, PostgreSQL, MongoDB, Elasticsearch, React, Next.js, Tailwind, Docker, Kubernetes, AWS, GitHub Actions, Prometheus, Grafana, Nginx" src="https://skillicons.dev/icons?i=java%2Cspring%2Cnodejs%2Cts%2Cpython%2Ckafka%2Credis%2Cpostgres%2Cmongodb%2Celasticsearch%2Creact%2Cnextjs%2Ctailwind%2Cdocker%2Ckubernetes%2Caws%2Cgithubactions%2Cprometheus%2Cgrafana%2Cnginx&perline=10&theme=light">
 </picture>
 
 | Area | Tools |
