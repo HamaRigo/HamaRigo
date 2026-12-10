@@ -1,139 +1,115 @@
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=180&section=header&text=Mohamed%20Bouallagui&fontSize=38&fontColor=ffffff"/>
-</p>
+<a href="https://hamarigo.github.io/portfolio/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img alt="Mohamed Bouallagui, backend and full stack engineer in Doha. Fintech, distributed systems and LLM integration." src="assets/banner-light.svg" width="100%">
+  </picture>
+</a>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=HamaRigo&label=Profile%20Views&color=0e75b6&style=flat"/>
-<img src="https://img.shields.io/badge/Location-Doha%2C%20Qatar-2C5364?style=flat"/>
-<img src="https://img.shields.io/badge/Open%20to-Opportunities-0e75b6?style=flat"/>
+  <a href="https://hamarigo.github.io/portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-live%20demos-8A1538?style=for-the-badge"></a>
+  <a href="https://linkedin.com/in/mohamed-bouallagui-mb"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-connect-0B6A70?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:mohamed.bouallagui001@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-get%20in%20touch-141821?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
-# Hi, I'm Mohamed Bouallagui 👋
+I build secure, event-driven systems for fintech, banking and marketplace platforms in the MENA region: Spring Boot and Node.js microservices on Kafka and Redis Streams, Keycloak identity, Stripe payments, and LLMs wired into products through my own AI gateway. Most recently I was the only engineer on a live 12-service platform for a Qatar company.
 
-Backend and full stack engineer building secure, event-driven systems across fintech, banking and marketplace platforms in the MENA region. Backend is my strongest side, but I ship production frontends too. My career began in telecom infrastructure, which grounds a reliability- and uptime-first approach to distributed systems.
+My career started in telecom infrastructure, installing and tuning LTE networks. That is why I design for the moment a link goes down.
 
-I build **scalable backend systems**, **event-driven architectures** and **secure APIs** for high-reliability platforms.
+**Doha, Qatar** · Transferable residence permit, available immediately · Arabic (native), English (C1), French (C1)
 
-📍 Doha, Qatar · Transferable Residence Permit, immediately available
-📧 [mohamed.bouallagui001@gmail.com](mailto:mohamed.bouallagui001@gmail.com)
-🔗 [linkedin.com/in/mohamed-bouallagui-mb](https://linkedin.com/in/mohamed-bouallagui-mb)
+## Featured work
 
-**Languages:** Arabic 🇸🇦 (Native) • English 🇬🇧 (C1) • French 🇫🇷 (C1)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 AI Factory</h3>
+      Self-hosted LLM gateway, AI CRM and encrypted RAG knowledge base. One OpenAI-compatible API in front of Claude, OpenAI, Gemini, DeepSeek and local Ollama, with weighted routing, failover on 429/5xx, per-project token costs, PII redaction and an HMAC-chained audit log.
+      <br><br>
+      <code>Node.js</code> <code>Next.js</code> <code>PostgreSQL</code> <code>Ollama</code> <code>n8n</code> <code>Docker</code>
+      <br><br>
+      <a href="https://hamarigo.github.io/portfolio/#ai-factory"><b>Architecture and demo</b></a> · private repo, on request
+    </td>
+    <td width="50%" valign="top">
+      <h3>☕ Cup &amp; Go</h3>
+      Bilingual Arabic and English café ordering app for Qatar: iPhone and Android app plus website on one Fastify API. Drink customiser, idempotent checkout, live order status, curbside “I have arrived” check-in, loyalty stamps and a live barista board.
+      <br><br>
+      <code>React Native</code> <code>Expo</code> <code>Fastify</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Playwright</code>
+      <br><br>
+      <a href="https://cup-and-go-demo.vercel.app/app"><b>Try the app</b></a> · <a href="https://cup-and-go-demo.vercel.app/">Website</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚢 Rigoo Marine</h3>
+      Live bilingual platform for a Qatar marine-services company, built alone: 12 Spring Boot 3.2 services, 240+ endpoints, six Kafka topics, Stripe Checkout and five role-based dashboards. Runs as 18 containers on Oracle Cloud behind Nginx with CI/CD and CodeQL.
+      <br><br>
+      <code>Java 17</code> <code>Spring Cloud</code> <code>Kafka</code> <code>React</code> <code>PostgreSQL</code> <code>Stripe</code>
+      <br><br>
+      <a href="https://rigoomarine.com"><b>rigoomarine.com</b></a> · <a href="https://github.com/HamaRigo/rigoo-marine">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛒 Grocery Marketplace</h3>
+      Multi-vendor delivery platform built solo: 13 modules and 80+ endpoints, a checkout saga with compensation, a transactional outbox on Redis Streams, Stripe vendor subscriptions, live rider GPS over WebSocket and Elasticsearch geo search.
+      <br><br>
+      <code>Fastify</code> <code>TypeScript</code> <code>Drizzle</code> <code>Redis Streams</code> <code>Elasticsearch</code> <code>Stripe</code>
+      <br><br>
+      <a href="https://bakala-shop.vercel.app/"><b>Live site</b></a> · <a href="https://github.com/HamaRigo/Grocery-marketplace">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔍 OCR and fraud detection</h3>
+      Built inside Arab Tunisian Bank’s IT team: a 9-module Spring Cloud platform on Kafka with Keycloak SSO, async multilingual OCR for cheques, bills and IDs, and OpenCV signature matching that flags risk at 0.7.
+      <br><br>
+      <code>Spring Cloud</code> <code>Kafka</code> <code>Keycloak</code> <code>Tesseract</code> <code>OpenCV</code> <code>Flask</code>
+      <br><br>
+      <a href="https://hamarigo.github.io/portfolio/#fraud"><b>Try the demo</b></a> · <a href="https://github.com/HamaRigo/realtime-fraud-pipeline">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📱 Rashfa Cafe menu</h3>
+      Bilingual Arabic RTL and English digital menu for a café in Doha, opened from a QR code at the table. One self-contained HTML file with no dependencies and a reproducible Python build.
+      <br><br>
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Arabic RTL</code>
+      <br><br>
+      <a href="https://hamarigo.github.io/rashfa-cafe-restaurent-menu/"><b>Open the menu</b></a> · <a href="https://github.com/HamaRigo/rashfa-cafe-restaurent-menu">Code</a>
+    </td>
+  </tr>
+</table>
 
----
+## Experience
 
-# 🚀 Tech Stack
+| When | Role | Highlights |
+| --- | --- | --- |
+| Aug 2025 – now | **Independent Full Stack Engineering Consultant**, Doha | Sole engineer on Rigoo Marine; built Cup & Go, Grocery Marketplace and AI Factory |
+| Sep 2024 – Feb 2025 | **Full Stack Engineer**, Arab Tunisian Bank | 9-module Spring Cloud platform, Keycloak SSO, OCR and fraud screening |
+| Nov 2021 – Sep 2024 | **Full Stack Developer**, International Systems Engineering | 1,000+ req/s APIs, 40% faster loads, deploys from 48 h to 15 min, OAuth2 SSO for 500+ users |
+| 2018 – 2021 | **Telecom Infrastructure Engineer**, Orange LTE and others | Led LTE/4G field deployments; automated incident troubleshooting in Python |
+
+Engineering degree in Computer Engineering, ESPRIT · AWS Certified Developer, Associate · Oracle Certified Associate, Java SE 8
+
+## Tech I work with
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,nodejs,ts,python,kafka,redis,postgres,mongodb,elasticsearch,react,nextjs,tailwind,docker,kubernetes,aws,githubactions,prometheus,grafana,nginx&perline=10&theme=dark">
+  <img alt="Java, Spring, Node.js, TypeScript, Python, Kafka, Redis, PostgreSQL, MongoDB, Elasticsearch, React, Next.js, Tailwind, Docker, Kubernetes, AWS, GitHub Actions, Prometheus, Grafana, Nginx" src="https://skillicons.dev/icons?i=java,spring,nodejs,ts,python,kafka,redis,postgres,mongodb,elasticsearch,react,nextjs,tailwind,docker,kubernetes,aws,githubactions,prometheus,grafana,nginx&perline=10&theme=light">
+</picture>
+
+| Area | Tools |
+| --- | --- |
+| Backend and messaging | Java 17, Spring Boot, Spring Cloud, WebFlux, Node.js, Fastify, Kafka, Redis Streams, WebSocket, SSE |
+| Architecture | Microservices, event-driven design, sagas, transactional outbox, circuit breaker, retry, bulkhead |
+| AI and LLM | LLM integration, RAG, model routing, OpenAI, Claude and Gemini APIs, Ollama, embeddings, n8n agents |
+| Security and payments | Keycloak, OAuth2, OIDC, JWT, RBAC, AES-256-GCM, Stripe, PCI-DSS (working knowledge) |
+| Cloud and DevOps | Docker, Kubernetes, AWS, Oracle Cloud, GitHub Actions, Jenkins, SonarQube, CodeQL, Prometheus, Grafana, Zipkin |
+
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HamaRigo/HamaRigo/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/HamaRigo/HamaRigo/output/github-contribution-grid-snake.svg">
+</picture>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,nodejs,ts,react,docker,kubernetes,kafka,postgres,mongodb,redis,elasticsearch,githubactions,aws,py"/>
+  Open to backend, full stack and distributed-systems roles in Qatar, in banking and fintech, energy, government platforms, aviation and logistics.<br>
+  <a href="https://hamarigo.github.io/portfolio/"><b>See the portfolio</b></a> · <a href="mailto:mohamed.bouallagui001@gmail.com">mohamed.bouallagui001@gmail.com</a> · <a href="https://linkedin.com/in/mohamed-bouallagui-mb">LinkedIn</a>
 </p>
-
-### Backend
-Java (Spring Boot, Spring Cloud, WebFlux) • Node.js • Fastify • TypeScript
-
-### Frontend
-React • TypeScript • Vite • MUI • Arabic RTL / i18n
-
-### Architecture
-Microservices • Distributed Systems • Event-Driven Architecture • Event Sourcing & Outbox Pattern • Saga Pattern • REST APIs
-
-### Messaging & Streaming
-Kafka • Redis Streams • WebSockets
-
-### Databases & Search
-PostgreSQL • MySQL • MongoDB • Drizzle ORM • Flyway • Elasticsearch
-
-### Security
-Keycloak • OAuth2 • OpenID Connect • JWT • RBAC • SSO • PCI-DSS (working knowledge)
-
-### AI
-Tesseract OCR (Arabic / French / English)
-
-### CMS
-WordPress (Custom Builds, Plugin Integration, 360° Virtual Tours)
-
-### Cloud & DevOps
-Docker • Kubernetes • CI/CD • GitHub Actions • AWS (EC2, S3, IAM, RDS, CloudWatch) • Prometheus • Grafana • Zipkin • Distributed Tracing
-
----
-
-# 💼 Experience
-
-**Full Stack Engineering Consultant — Rigoo Marine** — *Independent, Doha, Qatar* · Aug 2025 – Mar 2026
-Sole engineer on a live bilingual Arabic/English marine-services platform: 12-service Spring Cloud backend, Stripe payments, React RTL frontend, Prometheus metrics and distributed tracing, circuit breaker/retry/bulkhead resilience.
-
-**Full Stack Engineer, End-of-Studies Project (PFE)** — *Arab Tunisian Bank (ATB)* · Sep 2024 – Feb 2025
-9-module Spring Cloud platform on Kafka events, Keycloak SSO, multilingual Tesseract OCR pipeline and a fraud-scoring service.
-
-**Full Stack Developer, Enterprise Platforms** — *International Systems Engineering (ISE)* · Nov 2021 – Feb 2023
-1,000+ req/sec throughput, CI/CD cutting deploys from 48h to 15min, OAuth2 SSO for 500+ users, WordPress real-estate platform with 360° tours.
-
-**Telecom Infrastructure & Software Support** — *Network eXpertise/Orange LTE, FIRSTCOM, Alliance et Performance, Monsef Bey Technology Center* · 2018 – 2021
-LTE/4G deployment, IoT/hardware integration support, ERP deployment under SLA. *(Technical foundation before moving into software engineering.)*
-
----
-
-# 🧠 Key Projects
-
-### 🛒 Grocery Marketplace · Jun 2026 – Present
-Multi-vendor grocery delivery marketplace: store onboarding, catalog, cart, checkout, fulfillment, billing and admin reporting. Transactional outbox feeding Redis Streams, Elasticsearch geo/full-text search, Stripe payments and vendor subscriptions, and a rider dispatch engine with live GPS tracking over WebSocket. The retrieval layer is designed as the foundation for a planned LLM agent with RAG.
-**Stack:** Fastify • TypeScript • Drizzle ORM • PostgreSQL • Redis Streams • Elasticsearch • Stripe
-**Live:** [bakala-shop.vercel.app](https://bakala-shop.vercel.app/) · **Repo:** [github.com/HamaRigo/Grocery-marketplace](https://github.com/HamaRigo/Grocery-marketplace)
-
-### 🚢 Rigoo Marine Platform · Aug 2025 – Mar 2026
-Bilingual (Arabic/English, full RTL) marine-services platform for a real Qatar company. Sole engineer on a 12-service Spring Boot 3.2 / Java 17 backend behind Spring Cloud Gateway and Eureka, Stripe Checkout with idempotent webhooks, five role-based dashboards, and a React 18 + Vite + MUI frontend.
-**Stack:** Spring Boot • Java 17 • Spring Cloud • React • PostgreSQL • Stripe
-**Live:** [rigoomarine.com](https://rigoomarine.com) · **Repo:** [github.com/HamaRigo/rigoo-marine](https://github.com/HamaRigo/rigoo-marine)
-
-### 🔍 OCR & Fraud Detection Platform (ATB end-of-studies project) · Sep 2024 – Feb 2025
-Operators upload cheques, bills and IDs for multilingual OCR; a fraud-scoring service returns a 0–1 risk score flagged at 0.7, published through Kafka topics `ocr-results` and `fraud-alerts`. Keycloak SSO on every service, graceful degradation when scoring is down, and an 11-service Docker Compose stack with Prometheus, Grafana, Fluentd/Elasticsearch and Zipkin.
-**Stack:** Spring Cloud • Kafka • Keycloak • Tesseract OCR • WebFlux • MySQL • Prometheus
-**Repo:** [github.com/HamaRigo/realtime-fraud-pipeline](https://github.com/HamaRigo/realtime-fraud-pipeline)
-
-### ☕ Rashfa Cafe — Bilingual QR Code Digital Menu · Apr 2026
-Bilingual Arabic RTL / English single-page menu reached by QR code: five categories priced in QAR rendered from structured data, language toggle, and story, gallery and visit sections with WhatsApp and Instagram links.
-**Stack:** HTML • CSS • Vanilla JavaScript
-**Repo:** [github.com/HamaRigo/rashfa-cafe-restaurent-menu](https://github.com/HamaRigo/rashfa-cafe-restaurent-menu)
-
-### 🏠 Real-Estate Platform (WordPress) · 2021 – 2023
-Full property rental and sales platform (apartments, warehouses, villas) built end-to-end on WordPress with 360° virtual-tour plugin integration.
-**Stack:** WordPress • 360° Virtual Tours • CMS
-
-### 💬 Real-Time Chat (University Project) · 2022 – 2023
-WebSocket chat in a Java + TypeScript forum app with Redis pub/sub fan-out and automatic reconnection/session recovery.
-**Stack:** WebSockets • Redis Pub/Sub • Java • TypeScript
-**Repo:** [github.com/HamaRigo/PI_forum-chat](https://github.com/HamaRigo/PI_forum-chat)
-
----
-
-# 🏗 Architecture Interests
-
-Distributed systems • High-performance APIs • Event-driven microservices • Fintech infrastructure • Scalable backend platforms
-
----
-
-# 📊 GitHub Activity
-
-<p align="center">
-<!-- Contribution Snake -->
-<img src="https://raw.githubusercontent.com/HamaRigo/HamaRigo/output/github-contribution-grid-snake.svg" height="160" alt="Contribution Snake"/>
-<!-- Contribution Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=HamaRigo&theme=react-dark&hide_border=true" height="160" alt="Contribution Graph"/>
-<!-- GitHub Streak -->
-<img src="https://streak-stats.demolab.com/?user=HamaRigo&theme=tokyonight&hide_border=true" height="160" alt="GitHub Streak"/>
-</p>
-
----
-
-# 🎯 Target Sectors
-
-Banking & Fintech • Energy & Oil/Gas • Government Digital Platforms • Aviation & Logistics • Tech Consulting
-
----
-
-# 🌍 Connect With Me
-
-**LinkedIn:** [linkedin.com/in/mohamed-bouallagui-mb](https://linkedin.com/in/mohamed-bouallagui-mb)
-**GitHub:** [github.com/HamaRigo](https://github.com/HamaRigo)
-**Portfolio:** [hamarigo.github.io/portfolio](https://hamarigo.github.io/portfolio)
-**Email:** [mohamed.bouallagui001@gmail.com](mailto:mohamed.bouallagui001@gmail.com)
