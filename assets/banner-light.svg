@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Mohamed Bouallagui, backend and full stack engineer in Doha">
+  <style>
+    .bar { transform-box: fill-box; transform-origin: left; animation: grow 6s cubic-bezier(.2,.7,.2,1) infinite; }
+    .ms  { opacity: 0; animation: show 6s ease infinite; }
+    .dot { animation: pulse 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes grow { 0% { transform: scaleX(0); } 12% { transform: scaleX(1); } 88% { transform: scaleX(1); opacity:1; } 96%,100% { transform: scaleX(1); opacity:0; } }
+    @keyframes show { 0%,6% { opacity: 0; } 14%,88% { opacity: 1; } 96%,100% { opacity: 0; } }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+    @media (prefers-reduced-motion: reduce) { .bar, .ms, .dot { animation: none; opacity: 1; transform: none; } }
+  </style>
+  <rect width="1200" height="340" rx="18" fill="#F1F2F4"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect x="60" y="56" width="40" height="40" rx="10" fill="#141821"/>
+  <text x="80" y="82" font-size="15" font-weight="800" fill="#F1F2F4" text-anchor="middle">MB</text>
+  <circle class="dot" cx="122" cy="76" r="5" fill="#23784A"/>
+  <text x="134" y="81" font-size="15" fill="#4B5263">Doha, Qatar. Available immediately</text>
+  <text x="58" y="160" font-size="54" font-weight="800" letter-spacing="-1.8" fill="#141821">Mohamed Bouallagui</text>
+  <text x="60" y="204" font-size="24" font-weight="600" fill="#8A1538">Backend and full stack engineer</text>
+  <text x="60" y="244" font-size="17" fill="#4B5263">Fintech, distributed systems and LLM integration.</text>
+  <text x="60" y="270" font-size="17" fill="#4B5263">Spring Boot and Node.js on Kafka and Redis Streams.</text>
+  <rect x="700" y="58" width="440" height="250" rx="16" fill="#FFFFFF" stroke="#D5D9E0"/>
+  <text x="720" y="90" font-size="15" font-weight="700" fill="#141821">POST /orders</text>
+  <text x="1120" y="90" font-size="13" fill="#4B5263" text-anchor="end">trace, 64 ms</text>
+  <line x1="700" y1="108" x2="1140" y2="108" stroke="#D5D9E0"/>
+  <text x="720" y="138" font-size="13" fill="#4B5263"><tspan font-weight="600" fill="#141821">gateway</tspan> </text>
+  <rect x="850" y="124" width="250" height="20" rx="5" fill="#E7E9ED"/>
+  <rect class="bar" style="animation-delay:0.15s" x="850.0" y="127" width="215.0" height="14" rx="4" fill="#0B6A70"/>
+  <text class="ms" style="animation-delay:0.60s" x="1071.0" y="138" font-size="11" fill="#7A8192">64 ms</text>
+  <text x="732" y="164" font-size="13" fill="#4B5263">JWT check</text>
+  <rect x="850" y="150" width="250" height="20" rx="5" fill="#E7E9ED"/>
+  <rect class="bar" style="animation-delay:0.21s" x="854.3" y="153" width="19.4" height="14" rx="4" fill="#0B6A70"/>
+  <text class="ms" style="animation-delay:0.66s" x="879.6" y="164" font-size="11" fill="#7A8192">5 ms</text>
+  <text x="732" y="190" font-size="13" fill="#4B5263"><tspan font-weight="600" fill="#141821">orders</tspan> service</text>
+  <rect x="850" y="176" width="250" height="20" rx="5" fill="#E7E9ED"/>
+  <rect class="bar" style="animation-delay:0.36s" x="875.8" y="179" width="116.1" height="14" rx="4" fill="#0B6A70"/>
+  <text class="ms" style="animation-delay:0.81s" x="997.9" y="190" font-size="11" fill="#7A8192">34 ms</text>
+  <text x="744" y="216" font-size="13" fill="#4B5263">tx + outbox</text>
+  <rect x="850" y="202" width="250" height="20" rx="5" fill="#E7E9ED"/>
+  <rect class="bar" style="animation-delay:0.45s" x="884.4" y="205" width="77.4" height="14" rx="4" fill="#8A1538"/>
+  <text class="ms" style="animation-delay:0.90s" x="967.8" y="216" font-size="11" fill="#7A8192">23 ms</text>
+  <text x="732" y="242" font-size="13" fill="#4B5263">relay to stream</text>
+  <rect x="850" y="228" width="250" height="20" rx="5" fill="#E7E9ED"/>
+  <rect class="bar" style="animation-delay:0.93s" x="970.4" y="231" width="25.8" height="14" rx="4" fill="#0B6A70"/>
+  <text class="ms" style="animation-delay:1.38s" x="1002.2" y="242" font-size="11" fill="#7A8192">8 ms</text>
+  <text x="744" y="268" font-size="13" fill="#4B5263"><tspan font-weight="600" fill="#141821">search</tspan> index</text>
+  <rect x="850" y="254" width="250" height="20" rx="5" fill="#E7E9ED"/>
+  <rect class="bar" style="animation-delay:1.12s" x="1000.5" y="257" width="43.0" height="14" rx="4" fill="#0B6A70"/>
+  <text class="ms" style="animation-delay:1.57s" x="1049.5" y="268" font-size="11" fill="#7A8192">13 ms</text>
+  <text x="744" y="294" font-size="13" fill="#4B5263"><tspan font-weight="600" fill="#141821">dispatch</tspan> rider</text>
+  <rect x="850" y="280" width="250" height="20" rx="5" fill="#E7E9ED"/>
+  <rect class="bar" style="animation-delay:1.16s" x="1000.5" y="283" width="55.9" height="14" rx="4" fill="#0B6A70"/>
+  <text class="ms" style="animation-delay:1.61s" x="1062.4" y="294" font-size="11" fill="#7A8192">17 ms</text>
+  </g>
+</svg>
